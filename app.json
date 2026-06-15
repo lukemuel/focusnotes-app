@@ -1,24 +1,30 @@
 {
   "expo": {
-    "name": "FocusNotesApp",
-    "slug": "FocusNotesApp",
+    "name": "FocusNotes",
+    "slug": "focusnotes",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "scheme": "focusnotes",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.focusnotes.app",
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "FocusNotes uses speech recognition to convert your voice into notes.",
+        "NSMicrophoneUsageDescription": "FocusNotes uses the microphone to capture your voice for note-taking."
+      }
     },
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      "package": "com.focusnotes.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-status-bar",
+      "expo-web-browser"
+    ]
   }
 }
